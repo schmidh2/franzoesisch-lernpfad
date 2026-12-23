@@ -116,7 +116,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr1'), {
     A('Wie sagst du „Ich bin 16 Jahre alt“?', ['J’ai seize ans.', 'Je suis seize ans.', 'Je ai seize ans.', 'Je suis seize.'], 0, 'Das Alter sagst du mit avoir: j’ai … ans (vor Vokal j’).'),
     A('Wie begrüßt du deine Lehrerin höflich am Vormittag?', ['Bonjour, madame.', 'Salut, madame.', 'Coucou, madame.', 'Ça roule, madame.'], 0, 'Mit Erwachsenen sagst du bonjour und vous.'),
     A('Welche Form von „être“ passt? „Ils ___ autrichiens.“', ['sont', 'est', 'ont', 'êtes'], 0, 'ils sont = sie sind. ont gehört zu avoir.'),
-    A('Wann sagst du „vous“?', ['zu einer fremden erwachsenen Person oder zu mehreren Personen', 'zu deinem besten Freund', 'zu deiner Schwester', 'nie, nur „tu“ gibt es'], 0, 'vous ist die Höflichkeitsform und die Mehrzahl.'),
+    A('Wann sagst du „vous“?', ['zu einer fremden erwachsenen Person oder zu mehreren Personen', 'zu deinem besten Freund, den du seit der Volksschule kennst', 'zu deiner Schwester', 'nie, nur „tu“ gibt es'], 0, 'vous ist die Höflichkeitsform und die Mehrzahl.'),
     A('Welches Wort passt? „___ amie s’appelle Zoé.“', ['Mon', 'Ma', 'Mes', 'Nos'], 0, 'Vor einem Vokal steht mon, auch bei weiblichen Wörtern: mon amie.'),
     A('Wie sagst du „Ich wohne in Wien“?', ['J’habite à Vienne.', 'J’habite en Vienne.', 'Je suis habite Vienne.', 'J’habite de Vienne.'], 0, 'Bei Städten steht à: à Vienne, à Paris.'),
     L('Tu ___ quel âge ?', ['as'], 'tu as = du hast. Das Alter sagst du mit avoir.', 'Setze die richtige Form von avoir ein.'),

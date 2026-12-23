@@ -82,7 +82,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr2'), {
     ['Qu’est-ce que c’est ?', 'Was ist das?'], ['C’est qui ?', 'Wer ist das?'], ['quarante', 'vierzig'], ['soixante-neuf', 'neunundsechzig']
   ],
   pool: [
-    A('Wie bestellst du höflich einen Kaffee?', ['Je voudrais un café, s’il vous plaît.', 'Je veux un café !', 'Donne-moi un café.', 'Café !'], 0, 'je voudrais + s’il vous plaît ist höflich.'),
+    A('Wie bestellst du höflich einen Kaffee?', ['Je voudrais un café, s’il vous plaît.', 'Je veux un café, et tout de suite !', 'Donne-moi un café.', 'Café !'], 0, 'je voudrais + s’il vous plaît ist höflich.'),
     A('Was bedeutet „Ça fait quatre euros“?', ['Das macht vier Euro.', 'Das kostet vierzig Euro.', 'Ich habe vier Euro.', 'Es gibt vier Euro.'], 0, 'ça fait = das macht (Preis).'),
     A('Welche Endung hat ein -er-Verb bei „nous“?', ['-ons', '-ez', '-ent', '-es'], 0, 'nous parlons, nous habitons: die Endung ist -ons.'),
     A('Wie fragst du „Wohnst du hier?“ mit est-ce que?', ['Est-ce que tu habites ici ?', 'Qu’est-ce que tu habites ici ?', 'Est-ce tu habites ici ?', 'Que tu habites ici ?'], 0, 'Est-ce que + Aussagesatz ergibt eine Ja-Nein-Frage.'),

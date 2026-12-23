@@ -88,7 +88,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr8'), {
     S('Ordne die Wörter zu einem Satz.', ['Ce', 'soir', 'je', 'ne', 'vais', 'pas', 'sortir'], 'Ce soir, je ne vais pas sortir.', true),
     S('Ordne die Wörter zu einem Satz.', ['Demain', 'nous', 'allons', 'jouer', 'au', 'foot'], 'Demain, nous allons jouer au foot.', true),
     H('Je me lève à sept heures et je prends mon petit déjeuner.', 'Was macht die Person um sieben Uhr?', ['Sie steht auf.', 'Sie geht schlafen.', 'Sie kommt nach Hause.', 'Sie geht zur Schule.'], 0, 'se lever = aufstehen.'),
-    H('Le soir, je dois faire mes devoirs et ranger ma chambre.', 'Was muss die Person am Abend tun?', ['die Hausübung machen und aufräumen', 'ins Kino gehen', 'Freunde besuchen', 'Sport machen'], 0, 'devoir = müssen; devoirs / ranger sa chambre.'),
+    H('Le soir, je dois faire mes devoirs et ranger ma chambre.', 'Was muss die Person am Abend tun?', ['die Hausübung machen und aufräumen', 'ins Kino gehen', 'alte Freunde aus der Schule besuchen', 'Sport machen'], 0, 'devoir = müssen; devoirs / ranger sa chambre.'),
     H('Samedi, nous allons faire du vélo.', 'Was haben sie vor?', ['Fahrrad fahren', 'schwimmen', 'ins Kino gehen', 'schlafen'], 0, 'faire du vélo = Rad fahren; nous allons = wir werden.'),
     H('Elle ne se couche jamais avant onze heures.', 'Wann geht sie ins Bett?', ['nie vor 23 Uhr', 'immer um 11 Uhr', 'nie nach 11 Uhr', 'jeden Tag um 11 Uhr'], 0, 'ne … jamais avant = nie vor.'),
     D('Je me lève à sept heures.', ['Je me lève à sept heures.'], 'Ich stehe um sieben Uhr auf.'),

@@ -80,7 +80,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr10'), {
     L('Ils ___ (connaître) un bon restaurant.', ['connaissent'], 'ils connaissent.', 'Setze die richtige Form ein.'),
     A('Wie sagst du „Mein Geburtstag ist am 12. Mai“?', ['Mon anniversaire est le douze mai.', 'Mon anniversaire est le douze de mai.', 'Mon anniversaire est douze mai.', 'Mon anniversaire est à douze mai.'], 0, 'le + Zahl + Monat, ohne „de“.'),
     A('Wie sagst du „am 1. Juni“?', ['le premier juin', 'le un juin', 'le une juin', 'le prime juin'], 0, 'Der Erste heißt le premier.'),
-    A('Wie lautet der Geburtstagswunsch?', ['Joyeux anniversaire !', 'Bon appétit !', 'Bonne nuit !', 'À bientôt !'], 0, 'Joyeux anniversaire = Alles Gute zum Geburtstag.'),
+    A('Wie lautet der Geburtstagswunsch?', ['Joyeux anniversaire !', 'Bon appétit, à tous !', 'Bonne nuit !', 'À bientôt !'], 0, 'Joyeux anniversaire = Alles Gute zum Geburtstag.'),
     A('Welche Form passt? „Tu ___ venir à ma fête ?“ (kannst)', ['peux', 'peut', 'pouvez', 'pouvoir'], 0, 'tu peux.'),
     A('Welche Form passt? „Nous ___ inviter tous nos amis.“ (wollen)', ['voulons', 'voulez', 'veulent', 'veut'], 0, 'nous voulons.'),
     A('Welche Form passt? „Il ___ nager.“ (kann, weil gelernt)', ['sait', 'sais', 'savez', 'connaît'], 0, 'savoir + Infinitiv.'),

@@ -67,7 +67,7 @@ Object.assign(THEMEN.find(t => t.id === 'hp7'), {
     H('On joue au basket à quatre heures.', 'Wann spielen sie Basketball?', ['um 4 Uhr', 'um 2 Uhr', 'um 6 Uhr'], 0, 'quatre heures = 4 Uhr.'),
     H('Ma tante joue du piano.', 'Was spielt die Tante?', ['Klavier', 'Gitarre', 'Fußball'], 0, 'jouer du piano = Klavier spielen.'),
     Z('a (hat) oder à (zu, in)? Setze ein.', ['a (hat)', 'à (zu, in)'], [['Léa … un chien.', 0], ['Je vais … l’école.', 1], ['Il … douze ans.', 0], ['Nous sommes … Vienne.', 1], ['Mon frère … un chat.', 0], ['Elle habite … Paris.', 1]], 'a (ohne Akzent) ist die Form von avoir: er/sie/es hat. à (mit Akzent) heißt zu, in oder nach.'),
-    A('Wie funktioniert Schattensprechen?', ['erst hören, dann leise mitsprechen, dann laut nachsprechen', 'erst alles aufschreiben, dann hören', 'nur lesen und nicht sprechen', 'nur mit Aufnahme und Mikrofon'], 0, 'Beim Schattensprechen hörst du zuerst, sprichst dann mit und dann nach. Die Seite nimmt nichts auf.'),
+    A('Wie funktioniert Schattensprechen?', ['erst hören, dann leise mitsprechen, dann laut nachsprechen', 'erst alles sorgfältig aufschreiben und danach einmal anhören', 'nur lesen und nicht sprechen', 'nur mit Aufnahme und Mikrofon'], 0, 'Beim Schattensprechen hörst du zuerst, sprichst dann mit und dann nach. Die Seite nimmt nichts auf.'),
     HV('Hör die Sprachnachricht von Hugo.', [
       ['', 'Salut Léa, c’est Hugo. Demain, nous avons maths à huit heures et sport à dix heures. Après, je joue au foot avec Max. Tu viens avec nous ? À demain !']], [
       ['Wann hat Hugo Mathematik?', ['um 8 Uhr', 'um 10 Uhr', 'um 6 Uhr'], 0],

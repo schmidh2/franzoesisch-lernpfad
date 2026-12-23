@@ -3,7 +3,7 @@ const mehr = (id, aufgaben, karten) => { const t = THEMEN.find(x => x.id === id)
 /* 21.12.2026 */
 mehr('fr0', [
   A('Wie klingt „au“ in „jaune“?', ['wie o', 'wie au in „Haus“', 'wie a', 'wie ü'], 0, '„au“ und „eau“ klingen im Französischen wie o.'),
-  A('Wie klingt das „g“ in „rouge“?', ['weich, wie das g in „Garage“ (zweites g)', 'hart, wie in „Gans“', 'wie k', 'gar nicht'], 0, 'g vor e und i ist weich; vor a, o und u ist es hart.'),
+  A('Wie klingt das „g“ in „rouge“?', ['weich, wie das g in „Garage“ (zweites g)', 'hart, wie das g in „Gans“ oder „gut“', 'wie k', 'gar nicht'], 0, 'g vor e und i ist weich; vor a, o und u ist es hart.'),
   L('le + ami → ___', ['l’ami', 'l\'ami'], 'Vor Vokal wird le zu l’.', 'Verbinde die Wörter richtig.'),
   K('Klicke alle Wörter an, in denen man den Laut „u“ (geschrieben ou) hört.', '*rouge* lune *bonjour* rue *vous*', '„ou“ klingt wie deutsches u, „u“ in „lune“ und „rue“ wie ü.'),
   H('la voiture', 'Du hörst ein Wort. Was bedeutet es?', ['das Auto', 'die Straße', 'die Schwester', 'der Käse'], 0, 'la voiture = das Auto; „oi“ klingt wie „ua“.')
@@ -71,7 +71,7 @@ mehr('kul2', [
   A('Wie heißt der höchste Berg der Alpen an der Grenze zwischen Frankreich und Italien?', ['le mont Blanc', 'le mont Ventoux', 'le puy de Dôme', 'le mont Saint-Michel'], 0, 'Der Mont Blanc ist rund 4800 m hoch.'),
   Z('Fluss oder Stadt?', ['un fleuve', 'une ville'], [['la Loire', 0], ['Lyon', 1], ['la Garonne', 0], ['Toulouse', 1]], 'fleuve = Fluss, der ins Meer mündet.'),
   L('La Seine traverse ___. (Hauptstadt)', 'Paris', 'Die Seine fließt durch Paris.'),
-  A('Was ist ein „TGV“?', ['ein Hochgeschwindigkeitszug', 'ein Käse', 'ein Fest', 'eine Schule'], 0, 'TGV = train à grande vitesse.')
+  A('Was ist ein „TGV“?', ['ein Hochgeschwindigkeitszug', 'ein Käse', 'ein Fest', 'eine Schule auf dem Land'], 0, 'TGV = train à grande vitesse.')
 ], [['la côte', 'die Küste'], ['le fleuve', 'der Strom, Fluss'], ['l’île', 'die Insel'], ['le port', 'der Hafen']]);
 mehr('hp3', [
   H('Il est huit heures et quart.', 'Wie spät ist es?', ['8:15', '8:45', '7:45', '4:08'], 0, 'et quart = Viertel nach.'),
@@ -86,8 +86,8 @@ mehr('hp4', [
   D('Il fait beau.', 'Il fait beau.', 'Es ist schönes Wetter.')
 ], [['parce que', 'weil'], ['le spectacle', 'die Aufführung'], ['l’horaire', 'der Fahrplan'], ['acheter', 'kaufen']]);
 mehr('hp8', [
-  H('Excusez-moi, à quelle heure part le prochain train pour Lyon ?', 'Was will die Person wissen?', ['die Abfahrtszeit des nächsten Zugs nach Lyon', 'den Preis einer Karte nach Lyon', 'den Weg zum Bahnhof', 'ob der Zug aus Lyon kommt'], 0, 'à quelle heure part … = wann fährt … ab.'),
+  H('Excusez-moi, à quelle heure part le prochain train pour Lyon ?', 'Was will die Person wissen?', ['die Abfahrtszeit des nächsten Zugs nach Lyon', 'den Preis einer Fahrkarte nach Lyon', 'den Weg zum Bahnhof', 'ob der Zug aus Lyon kommt'], 0, 'à quelle heure part … = wann fährt … ab.'),
   H('Ce soir, on reste à la maison. On prépare une pizza ensemble.', 'Was ist geplant?', ['daheim gemeinsam Pizza machen', 'im Restaurant essen', 'ins Kino gehen', 'eine Pizza bestellen und abholen'], 0, 'rester à la maison = zu Hause bleiben, préparer = zubereiten.'),
-  A('Jemand fragt: « Qu’est-ce que tu fais ce week-end ? » Welche Antwort passt?', ['Je vais voir mes grands-parents.', 'Il est cinq heures.', 'Je m’appelle Nina.', 'C’est trois euros.'], 0, 'Gefragt ist nach den Plänen.'),
+  A('Jemand fragt: « Qu’est-ce que tu fais ce week-end ? » Welche Antwort passt?', ['Je vais voir mes grands-parents.', 'Il est cinq heures.', 'Je m’appelle Nina et toi ?', 'C’est trois euros.'], 0, 'Gefragt ist nach den Plänen.'),
   D('À bientôt !', ['À bientôt !', 'À bientôt'], 'À bientôt = Bis bald.')
 ], [['rester', 'bleiben'], ['ensemble', 'gemeinsam'], ['prochain', 'nächster'], ['partir', 'wegfahren, abfahren']]);

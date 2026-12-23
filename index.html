@@ -1265,12 +1265,12 @@ Object.assign(THEMEN.find(t => t.id === 'fr0'), {
     A('Wie klingt „é“ in „été“?', ['geschlossen, wie e in „Tee“', 'offen, wie e in „Bett“', 'wie ü', 'stumm'], 0, 'é (accent aigu) ist ein geschlossenes e.'),
     A('Wie spricht man „ç“ in „garçon“?', ['wie scharfes s', 'wie k', 'wie sch', 'wie z in „Zahn“'], 0, 'ç (cédille) ist ein s-Laut.'),
     A('Welcher Buchstabe am Ende von „petit“ wird NICHT gesprochen?', ['t', 'p', 'e', 'i'], 0, 'Endkonsonanten wie -t sind meist stumm: petit klingt wie „p(e)ti“, das -t am Ende ist stumm.'),
-    A('Was ist ein Nasal?', ['bon (ohne n-Laut am Ende)', 'bonne (mit n-Laut)', 'une', 'animal'], 0, 'In bon wird das n nicht gesprochen, die Luft geht durch die Nase.'),
-    A('Wie spricht man „ou“ aus?', ['wie deutsches „u“', 'wie ü', 'wie ö', 'wie au'], 0, 'ou klingt wie u: vous, nous, jour.'),
+    A('Was ist ein Nasal?', ['bon (ohne n-Laut am Ende)', 'bonne (mit hörbarem n-Laut)', 'une', 'animal'], 0, 'In bon wird das n nicht gesprochen, die Luft geht durch die Nase.'),
+    A('Wie spricht man „ou“ aus?', ['wie deutsches „u“', 'wie ü', 'wie ö', 'wie deutsches „au“'], 0, 'ou klingt wie u: vous, nous, jour.'),
     A('Wie klingt „oi“?', ['wie „ua“ in einem Zug', 'wie „eu“', 'wie „oi“ in „Boiler“', 'wie „i“'], 0, 'moi, voiture: „mua“, „vuatür“.'),
     A('Was gilt für das „h“ im Französischen?', ['Es ist immer stumm.', 'Es klingt wie im Deutschen.', 'Es klingt wie „ch“.', 'Es klingt wie „k“.'], 0, 'hôtel, homme, heure: das h wird nie gesprochen.'),
-    A('Wo liegt im Französischen meist die Betonung?', ['auf der letzten Silbe der Wortgruppe', 'auf der ersten Silbe', 'auf der vorletzten Silbe', 'immer auf dem e'], 0, 'chocolat, université: der Ton liegt hinten.'),
-    A('Was bedeutet „la liaison“?', ['Ein stummer Endkonsonant wird vor einem Vokal mitgesprochen.', 'Ein Buchstabe wird weggelassen.', 'Zwei Wörter werden zusammengeschrieben.', 'Ein Akzent wird gesetzt.'], 0, 'les amis klingt wie „lezami“.'),
+    A('Wo liegt im Französischen meist die Betonung?', ['auf der letzten Silbe der Wortgruppe', 'auf der ersten Silbe', 'auf der vorletzten Silbe jedes Wortes', 'immer auf dem e'], 0, 'chocolat, université: der Ton liegt hinten.'),
+    A('Was bedeutet „la liaison“?', ['Ein stummer Endkonsonant wird vor einem Vokal mitgesprochen.', 'Ein Buchstabe am Wortende wird beim Schreiben weggelassen.', 'Zwei Wörter werden zusammengeschrieben.', 'Ein Akzent wird gesetzt.'], 0, 'les amis klingt wie „lezami“.'),
     A('Welches Wort hat ein „h aspiré“?', ['le héros', 'l’homme', 'l’hôtel', 'l’heure'], 0, 'le héros: kein Apostroph, keine Liaison. Die anderen sind „h muet“.'),
     A('Wie heißt es richtig: „der Hamster“?', ['le hamster', 'l’hamster', 'la hamster', 'les hamster'], 0, 'hamster hat ein h aspiré, deshalb kein Apostroph: le hamster.'),
     Z('Hat das Wort einen Nasal?', ['Nasal (n/m nicht gesprochen)', 'kein Nasal (n gesprochen)'], [['bon', 0], ['pain', 0], ['enfant', 0], ['une', 1], ['bonne', 1], ['animal', 1]], 'Nasal nur, wenn nach n/m kein Vokal und kein zweites n/m folgt.'),
@@ -1413,7 +1413,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr1'), {
     A('Wie sagst du „Ich bin 16 Jahre alt“?', ['J’ai seize ans.', 'Je suis seize ans.', 'Je ai seize ans.', 'Je suis seize.'], 0, 'Das Alter sagst du mit avoir: j’ai … ans (vor Vokal j’).'),
     A('Wie begrüßt du deine Lehrerin höflich am Vormittag?', ['Bonjour, madame.', 'Salut, madame.', 'Coucou, madame.', 'Ça roule, madame.'], 0, 'Mit Erwachsenen sagst du bonjour und vous.'),
     A('Welche Form von „être“ passt? „Ils ___ autrichiens.“', ['sont', 'est', 'ont', 'êtes'], 0, 'ils sont = sie sind. ont gehört zu avoir.'),
-    A('Wann sagst du „vous“?', ['zu einer fremden erwachsenen Person oder zu mehreren Personen', 'zu deinem besten Freund', 'zu deiner Schwester', 'nie, nur „tu“ gibt es'], 0, 'vous ist die Höflichkeitsform und die Mehrzahl.'),
+    A('Wann sagst du „vous“?', ['zu einer fremden erwachsenen Person oder zu mehreren Personen', 'zu deinem besten Freund, den du seit der Volksschule kennst', 'zu deiner Schwester', 'nie, nur „tu“ gibt es'], 0, 'vous ist die Höflichkeitsform und die Mehrzahl.'),
     A('Welches Wort passt? „___ amie s’appelle Zoé.“', ['Mon', 'Ma', 'Mes', 'Nos'], 0, 'Vor einem Vokal steht mon, auch bei weiblichen Wörtern: mon amie.'),
     A('Wie sagst du „Ich wohne in Wien“?', ['J’habite à Vienne.', 'J’habite en Vienne.', 'Je suis habite Vienne.', 'J’habite de Vienne.'], 0, 'Bei Städten steht à: à Vienne, à Paris.'),
     L('Tu ___ quel âge ?', ['as'], 'tu as = du hast. Das Alter sagst du mit avoir.', 'Setze die richtige Form von avoir ein.'),
@@ -1549,7 +1549,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr10'), {
     L('Ils ___ (connaître) un bon restaurant.', ['connaissent'], 'ils connaissent.', 'Setze die richtige Form ein.'),
     A('Wie sagst du „Mein Geburtstag ist am 12. Mai“?', ['Mon anniversaire est le douze mai.', 'Mon anniversaire est le douze de mai.', 'Mon anniversaire est douze mai.', 'Mon anniversaire est à douze mai.'], 0, 'le + Zahl + Monat, ohne „de“.'),
     A('Wie sagst du „am 1. Juni“?', ['le premier juin', 'le un juin', 'le une juin', 'le prime juin'], 0, 'Der Erste heißt le premier.'),
-    A('Wie lautet der Geburtstagswunsch?', ['Joyeux anniversaire !', 'Bon appétit !', 'Bonne nuit !', 'À bientôt !'], 0, 'Joyeux anniversaire = Alles Gute zum Geburtstag.'),
+    A('Wie lautet der Geburtstagswunsch?', ['Joyeux anniversaire !', 'Bon appétit, à tous !', 'Bonne nuit !', 'À bientôt !'], 0, 'Joyeux anniversaire = Alles Gute zum Geburtstag.'),
     A('Welche Form passt? „Tu ___ venir à ma fête ?“ (kannst)', ['peux', 'peut', 'pouvez', 'pouvoir'], 0, 'tu peux.'),
     A('Welche Form passt? „Nous ___ inviter tous nos amis.“ (wollen)', ['voulons', 'voulez', 'veulent', 'veut'], 0, 'nous voulons.'),
     A('Welche Form passt? „Il ___ nager.“ (kann, weil gelernt)', ['sait', 'sais', 'savez', 'connaît'], 0, 'savoir + Infinitiv.'),
@@ -1791,7 +1791,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr12'), {
     A('Wie sagst du „Meiner Meinung nach ist das cool“?', ['À mon avis, c’est cool.', 'Dans mon avis, c’est cool.', 'En mon avis, c’est cool.', 'De mon avis, c’est cool.'], 0, 'à mon avis.'),
     A('Welches Pronomen ersetzt „le gâteau“ in „Je mange le gâteau“?', ['le', 'la', 'les', 'lui'], 0, 'direktes Objekt, männlich: le.'),
     A('Ich rufe Marie an: „Je ___ téléphone.“', ['lui', 'la', 'le', 'leur'], 0, 'téléphoner à qn: indirektes Objekt, Einzahl: lui.'),
-    A('Wo steht das Objektpronomen?', ['vor dem konjugierten Verb', 'nach dem Verb', 'am Satzende', 'vor dem Subjekt'], 0, 'Je le mange.'),
+    A('Wo steht das Objektpronomen?', ['vor dem konjugierten Verb', 'nach dem konjugierten Verb', 'am Satzende', 'vor dem Subjekt'], 0, 'Je le mange.'),
     A('Wie sagst du „Ich werde es essen“ (le gâteau)?', ['Je vais le manger.', 'Je le vais manger.', 'Je vais manger le.', 'Je vais mange le.'], 0, 'Das Pronomen steht vor dem Infinitiv.'),
     A('Welches Relativpronomen passt? „La fille ___ parle est ma cousine.“', ['qui', 'que', 'où', 'quoi'], 0, 'qui ersetzt das Subjekt.'),
     A('Welches Relativpronomen passt? „Le film ___ je regarde est drôle.“', ['que', 'qui', 'où', 'quand'], 0, 'que ersetzt das Objekt.'),
@@ -1907,7 +1907,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr13'), {
     A('Wie sagst du „Er fragt, ob du kommst“?', ['Il demande si tu viens.', 'Il demande que tu viens.', 'Il demande est-ce que tu viens.', 'Il dit si tu viens.'], 0, 'demander si = fragen, ob.'),
     A('Wie lautet der Imperativ von „être“ (tu)? „___ patient !“', ['Sois', 'Es', 'Être', 'Soit'], 0, 'être: sois, soyons, soyez.'),
     A('Was bedeutet „Quel temps fait-il ?“', ['Wie ist das Wetter?', 'Wie spät ist es?', 'Wie alt bist du?', 'Wo wohnst du?'], 0, 'temps = Wetter oder Zeit.'),
-    A('Wie klingt das „s“ in „maison“?', ['summend, wie englisch z in zoo', 'wie scharfes s', 'wie sch', 'es ist stumm'], 0, 'Zwischen zwei Vokalen: weiches s.'),
+    A('Wie klingt das „s“ in „maison“?', ['summend, wie englisch z in zoo', 'wie ein scharfes s in „Fuß“', 'wie sch', 'es ist stumm'], 0, 'Zwischen zwei Vokalen: weiches s.'),
     A('Wie sagst du „Wir haben uns gut amüsiert“ (gemischt)?', ['Nous nous sommes bien amusés.', 'Nous avons nous amusé bien.', 'Nous nous avons amusés.', 'Nous sommes amusé.'], 0, 'être + Angleichung: amusés.'),
     L('Il ___ beau aujourd’hui.', ['fait'], 'il fait beau.', 'Welches Verb fehlt?'),
     L('Il ___ en hiver. (Schnee)', ['neige'], 'il neige.', 'Welches Verb fehlt?'),
@@ -2027,7 +2027,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr2'), {
     ['Qu’est-ce que c’est ?', 'Was ist das?'], ['C’est qui ?', 'Wer ist das?'], ['quarante', 'vierzig'], ['soixante-neuf', 'neunundsechzig']
   ],
   pool: [
-    A('Wie bestellst du höflich einen Kaffee?', ['Je voudrais un café, s’il vous plaît.', 'Je veux un café !', 'Donne-moi un café.', 'Café !'], 0, 'je voudrais + s’il vous plaît ist höflich.'),
+    A('Wie bestellst du höflich einen Kaffee?', ['Je voudrais un café, s’il vous plaît.', 'Je veux un café, et tout de suite !', 'Donne-moi un café.', 'Café !'], 0, 'je voudrais + s’il vous plaît ist höflich.'),
     A('Was bedeutet „Ça fait quatre euros“?', ['Das macht vier Euro.', 'Das kostet vierzig Euro.', 'Ich habe vier Euro.', 'Es gibt vier Euro.'], 0, 'ça fait = das macht (Preis).'),
     A('Welche Endung hat ein -er-Verb bei „nous“?', ['-ons', '-ez', '-ent', '-es'], 0, 'nous parlons, nous habitons: die Endung ist -ons.'),
     A('Wie fragst du „Wohnst du hier?“ mit est-ce que?', ['Est-ce que tu habites ici ?', 'Qu’est-ce que tu habites ici ?', 'Est-ce tu habites ici ?', 'Que tu habites ici ?'], 0, 'Est-ce que + Aussagesatz ergibt eine Ja-Nein-Frage.'),
@@ -2343,7 +2343,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr4'), {
     A('Wie sagst du „im Frühling“?', ['au printemps', 'en printemps', 'dans le printemps', 'à printemps'], 0, 'Nur beim Frühling: au printemps.'),
     A('Was passt als freundliche Antwort auf „On va au cinéma ce soir ?“', ['Bonne idée !', 'Au revoir !', 'Je m’appelle Léa.', 'J’ai quinze ans.'], 0, 'Bonne idée ! = Gute Idee!'),
     A('Was bedeutet „ce week-end“?', ['an diesem Wochenende', 'jedes Wochenende', 'letztes Wochenende', 'nächstes Jahr'], 0, 'ce = dieses, le week-end = das Wochenende.'),
-    A('Welche Antwort ist eine Absage?', ['Désolé, je ne peux pas.', 'Avec plaisir !', 'Pourquoi pas ?', 'D’accord !'], 0, 'je ne peux pas = ich kann nicht.'),
+    A('Welche Antwort ist eine Absage?', ['Désolé, je ne peux pas.', 'Avec plaisir !', 'Pourquoi pas ? D’accord !', 'D’accord !'], 0, 'je ne peux pas = ich kann nicht.'),
     A('Wie sagst du „Ich spiele gern Gitarre“?', ['J’aime jouer de la guitare.', 'J’aime joue la guitare.', 'J’aime jouer la guitare.', 'Je suis aime jouer de la guitare.'], 0, 'aimer + Infinitiv; Instrument mit jouer de la.'),
     L('Nous ___ (faire) du sport.', ['faisons'], 'nous faisons.', 'Setze die richtige Form ein.'),
     L('Vous ___ (faire) du ski ?', ['faites'], 'vous faites.', 'Setze die richtige Form ein.'),
@@ -2525,7 +2525,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr5'), {
     A('Welche Form passt? „Tu ___ le français ?“ (lernen)', ['apprends', 'apprend', 'apprenez', 'apprennent'], 0, 'tu apprends.'),
     A('Welches Wort passt? „___ heure est-il ?“', ['Quelle', 'Quel', 'Quels', 'Quelles'], 0, 'heure ist weiblich: quelle heure.'),
     A('Wie sagst du „Es gibt keinen Unterricht“?', ['Il n’y a pas de cours.', 'Il n’y a pas un cours.', 'Il y a pas des cours.', 'Il ne y a cours.'], 0, 'il n’y a pas de + Nomen.'),
-    A('Was bedeutet „le lycée“?', ['die Schule für die 15- bis 18-Jährigen', 'die Grundschule', 'die Universität', 'die Schulkantine'], 0, 'In Frankreich: collège bis 15, danach lycée.'),
+    A('Was bedeutet „le lycée“?', ['die Schule für die 15- bis 18-Jährigen', 'die Grundschule', 'die Universität nach der Matura', 'die Schulkantine'], 0, 'In Frankreich: collège bis 15, danach lycée.'),
     A('Was bedeutet „Je ne comprends pas“?', ['Ich verstehe nicht.', 'Ich lerne nicht.', 'Ich nehme nicht.', 'Ich weiß nicht.'], 0, 'comprendre = verstehen.'),
     L('Elle ___ (aller) au collège à pied.', ['va'], 'elle va.', 'Setze die richtige Form von aller ein.'),
     L('Nous ___ (aller) à la cantine.', ['allons'], 'nous allons.', 'Setze die richtige Form von aller ein.'),
@@ -2549,7 +2549,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr5'), {
     H('Il est dix heures et demie.', 'Wie spät ist es?', ['10:30', '9:30', '10:15', '11:30'], 0, 'dix heures et demie = 10:30.'),
     H('Le mercredi, j’ai cours d’anglais.', 'Wann hat die Person Englisch?', ['jeden Mittwoch', 'jeden Montag', 'jeden Freitag', 'jeden Samstag'], 0, 'le mercredi = jeden Mittwoch.'),
     H('Le cours de maths commence à huit heures et finit à neuf heures.', 'Wie lange dauert der Unterricht?', ['eine Stunde', 'eine halbe Stunde', 'zwei Stunden', 'fünf Minuten'], 0, 'von 8 bis 9 Uhr = eine Stunde.'),
-    H('Je ne comprends pas la question.', 'Was sagt die Person?', ['Sie versteht die Frage nicht.', 'Sie hat keine Frage.', 'Sie antwortet nicht.', 'Sie lernt nicht.'], 0, 'je ne comprends pas = ich verstehe nicht.'),
+    H('Je ne comprends pas la question.', 'Was sagt die Person?', ['Sie versteht die Frage nicht.', 'Sie hat keine Frage.', 'Sie will nicht antworten.', 'Sie lernt nicht.'], 0, 'je ne comprends pas = ich verstehe nicht.'),
     D('Je vais au collège en bus.', ['Je vais au collège en bus.'], 'Ich fahre mit dem Bus in die Schule.'),
     D('Le cours commence à huit heures.', ['Le cours commence à huit heures.'], 'Der Unterricht beginnt um acht Uhr.'),
     D('Je ne comprends pas.', ['Je ne comprends pas.'], 'Ich verstehe nicht.'),
@@ -2982,7 +2982,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr8'), {
     S('Ordne die Wörter zu einem Satz.', ['Ce', 'soir', 'je', 'ne', 'vais', 'pas', 'sortir'], 'Ce soir, je ne vais pas sortir.', true),
     S('Ordne die Wörter zu einem Satz.', ['Demain', 'nous', 'allons', 'jouer', 'au', 'foot'], 'Demain, nous allons jouer au foot.', true),
     H('Je me lève à sept heures et je prends mon petit déjeuner.', 'Was macht die Person um sieben Uhr?', ['Sie steht auf.', 'Sie geht schlafen.', 'Sie kommt nach Hause.', 'Sie geht zur Schule.'], 0, 'se lever = aufstehen.'),
-    H('Le soir, je dois faire mes devoirs et ranger ma chambre.', 'Was muss die Person am Abend tun?', ['die Hausübung machen und aufräumen', 'ins Kino gehen', 'Freunde besuchen', 'Sport machen'], 0, 'devoir = müssen; devoirs / ranger sa chambre.'),
+    H('Le soir, je dois faire mes devoirs et ranger ma chambre.', 'Was muss die Person am Abend tun?', ['die Hausübung machen und aufräumen', 'ins Kino gehen', 'alte Freunde aus der Schule besuchen', 'Sport machen'], 0, 'devoir = müssen; devoirs / ranger sa chambre.'),
     H('Samedi, nous allons faire du vélo.', 'Was haben sie vor?', ['Fahrrad fahren', 'schwimmen', 'ins Kino gehen', 'schlafen'], 0, 'faire du vélo = Rad fahren; nous allons = wir werden.'),
     H('Elle ne se couche jamais avant onze heures.', 'Wann geht sie ins Bett?', ['nie vor 23 Uhr', 'immer um 11 Uhr', 'nie nach 11 Uhr', 'jeden Tag um 11 Uhr'], 0, 'ne … jamais avant = nie vor.'),
     D('Je me lève à sept heures.', ['Je me lève à sept heures.'], 'Ich stehe um sieben Uhr auf.'),
@@ -3118,7 +3118,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr9'), {
     S('Ordne die Wörter zu einem Satz.', ['J’habite', 'dans', 'un', 'bel', 'appartement'], 'J’habite dans un bel appartement.', true),
     H('Dans ma chambre, il y a un lit, un bureau et une grande armoire.', 'Was hat das Zimmer nicht?', ['ein Sofa', 'ein Bett', 'einen Schreibtisch', 'einen Kasten'], 0, 'Es werden Bett, Schreibtisch und Kasten genannt, kein Sofa.'),
     H('Mon appartement est au troisième étage et il a un petit balcon.', 'Wo wohnt die Person?', ['im dritten Stock', 'im Erdgeschoß', 'im ersten Stock', 'im Keller'], 0, 'troisième étage = dritter Stock.'),
-    H('La table est entre la fenêtre et la porte.', 'Wo steht der Tisch?', ['zwischen Fenster und Tür', 'vor dem Fenster', 'hinter der Tür', 'neben dem Bett'], 0, 'entre … et … = zwischen.'),
+    H('La table est entre la fenêtre et la porte.', 'Wo steht der Tisch?', ['zwischen Fenster und Tür', 'vor dem Fenster', 'hinter der Tür', 'neben dem großen Bett'], 0, 'entre … et … = zwischen.'),
     H('Ma sœur est plus petite que moi mais elle est aussi sportive que mon frère.', 'Wer ist kleiner?', ['die Schwester', 'der Bruder', 'die Person selbst', 'niemand'], 0, 'plus petite que moi = kleiner als ich.'),
     D('Ma chambre est bleue et blanche.', ['Ma chambre est bleue et blanche.'], 'Mein Zimmer ist blau und weiß.'),
     D('Le livre est sur la table.', ['Le livre est sur la table.'], 'Das Buch liegt auf dem Tisch.'),
@@ -3203,15 +3203,15 @@ Object.assign(THEMEN.find(t => t.id === 'hp1'), {
     H('Bonsoir, madame. Comment allez-vous ?', 'Worum geht es? (Nur das Thema, nicht jedes Wort.)', ['Eine Person begrüßt höflich eine Frau am Abend.', 'Zwei Freunde verabreden sich für morgen.', 'Eine Person nennt ihr Alter.', 'Eine Person verabschiedet sich.'], 0, 'bonsoir = guten Abend, madame = gnädige Frau, comment allez-vous ? = wie geht es Ihnen? Das ist eine höfliche Begrüßung.'),
     H('Salut ! Je m’appelle Noah. J’ai seize ans et j’habite à Salzbourg.', 'Worum geht es?', ['Eine Person stellt sich vor.', 'Zwei Personen verabschieden sich.', 'Eine Person bestellt etwas.', 'Zwei Personen fragen, wie es geht.'], 0, 'je m’appelle, j’ai … ans, j’habite à: So stellt man sich vor.'),
     H('Au revoir, Léa ! À demain !', 'Was ist das?', ['eine Verabschiedung (bis morgen)', 'eine Begrüßung am Morgen', 'eine Vorstellung', 'eine Frage nach dem Alter'], 0, 'au revoir = auf Wiedersehen, à demain = bis morgen.'),
-    H('Bonjour, monsieur. Comment allez-vous ?', 'Mit wem spricht die Person? Achte auf „vous“.', ['mit einem Erwachsenen, höflich', 'mit einem guten Freund', 'mit ihrer Schwester', 'mit einem kleinen Kind'], 0, 'monsieur und vous (allez-vous) zeigen: höflich, mit einem Erwachsenen.'),
+    H('Bonjour, monsieur. Comment allez-vous ?', 'Mit wem spricht die Person? Achte auf „vous“.', ['mit einem Erwachsenen, höflich', 'mit einem guten alten Freund', 'mit ihrer Schwester', 'mit einem kleinen Kind'], 0, 'monsieur und vous (allez-vous) zeigen: höflich, mit einem Erwachsenen.'),
     H('Salut Hugo ! Ça va ? Et toi ?', 'Welches Wort zeigt, dass Hugo geduzt wird?', ['toi', 'ça', 'Hugo', 'et'], 0, 'toi gehört zu tu (du). Höflich hätte man „Et vous ?“ gesagt.'),
     /* Zahlen hören */
     H('J’ai seize ans.', 'Wie alt ist die Person?', ['16', '6', '17', '26'], 0, 'seize = 16 (six wäre 6).'),
     H('Mon anniversaire, c’est le treize mai.', 'Wann hat die Person Geburtstag?', ['am 13. Mai', 'am 30. Mai', 'am 3. Mai', 'am 14. Mai'], 0, 'treize = 13 (trente wäre 30).'),
     H('Mon numéro de téléphone, c’est le zéro six, quatorze, vingt-deux, trente et un, dix-huit.', 'Welche Nummer hörst du?', ['06 14 22 31 18', '06 04 22 31 18', '06 14 21 31 18', '06 14 22 13 18'], 0, 'zéro six = 06, quatorze = 14, vingt-deux = 22, trente et un = 31, dix-huit = 18.'),
     /* Begrüßung passend zuordnen */
-    H('Salut ! Ça va ?', 'Welche Antwort passt?', ['Ça va bien, merci. Et toi ?', 'Au revoir, madame.', 'J’ai seize ans.', 'Je suis de Vienne.'], 0, 'Auf „Ça va ?“ antwortest du mit „Ça va bien, merci. Et toi ?“.'),
-    H('Je m’appelle Zoé. Enchantée !', 'Welche Antwort passt?', ['Enchanté ! Je m’appelle Hugo.', 'À demain !', 'Bonne nuit, madame.', 'Il a seize ans.'], 0, 'Auf „Enchantée !“ (Freut mich) antwortest du ebenfalls „Enchanté !“ und stellst dich vor.'),
+    H('Salut ! Ça va ?', 'Welche Antwort passt?', ['Ça va bien, merci. Et toi ?', 'Au revoir, madame.', 'J’ai seize ans.', 'Je suis de Vienne, madame.'], 0, 'Auf „Ça va ?“ antwortest du mit „Ça va bien, merci. Et toi ?“.'),
+    H('Je m’appelle Zoé. Enchantée !', 'Welche Antwort passt?', ['Enchanté ! Je m’appelle Hugo.', 'À demain !', 'Bonne nuit, madame Martin.', 'Il a seize ans.'], 0, 'Auf „Enchantée !“ (Freut mich) antwortest du ebenfalls „Enchanté !“ und stellst dich vor.'),
     /* Schlüsselwörter, Reihenfolge, Zuordnen */
     Object.assign(K('Du hörst eine Vorstellung. Klicke Name, Alter und Wohnort an, die du hörst.', 'Lola *Lina* quatre *quatorze* Linz *Graz*', 'Der Name ist Lina (nicht Lola), die Zahl quatorze = 14 (nicht quatre = 4), die Stadt Graz (nicht Linz).'), { audio: 'Je m’appelle Lina, j’ai quatorze ans et j’habite à Graz.' }),
     Object.assign(S('Hör zu und bring die Teile in die Reihenfolge, in der du sie hörst.', ['J’habite à Linz.', 'J’ai seize ans.', 'Je m’appelle Noah.', 'Je suis de Vienne.'], 'Die Reihenfolge war: j’habite à Linz (Wohnort), j’ai seize ans (Alter), je m’appelle Noah (Name), je suis de Vienne (Herkunft). Hier hilft nur das Hören: Die Satzanfänge verraten, welche Information kommt.', false), { audio: 'J’habite à Linz. J’ai seize ans. Je m’appelle Noah. Je suis de Vienne.' }),
@@ -3433,16 +3433,16 @@ Object.assign(THEMEN.find(t => t.id === 'hp3'), {
   ],
   pool: [
     /* Frage hören, passende Antwort auswählen */
-    H('Vous désirez ?', 'Welche Antwort passt?', ['Je voudrais un jus d’orange, s’il vous plaît.', 'J’ai seize ans, merci.', 'Samedi, je joue au foot.', 'Je suis de Vienne.'], 0, 'Vous désirez ? wird im Café gefragt. Du bestellst mit Je voudrais … oder Je prends …'),
+    H('Vous désirez ?', 'Welche Antwort passt?', ['Je voudrais un jus d’orange, s’il vous plaît.', 'J’ai seize ans, merci.', 'Samedi, je joue au foot avec mes amis.', 'Je suis de Vienne.'], 0, 'Vous désirez ? wird im Café gefragt. Du bestellst mit Je voudrais … oder Je prends …'),
     H('Qu’est-ce que tu fais samedi ?', 'Welche Antwort passt?', ['Samedi, je joue au basket.', 'Samedi, il joue au basket.', 'Oui, d’accord !', 'Je m’appelle Hugo.'], 0, 'Die Frage geht an dich (tu), du antwortest mit je. Es wird nach einem Plan gefragt, nicht nach einem Ja oder Nein.'),
     H('Tu viens avec nous au cinéma ce soir ?', 'Du hast Lust. Welche Antwort passt?', ['Oui, avec plaisir !', 'Désolé, je ne peux pas.', 'Pas aujourd’hui.', 'Je ne suis pas libre.'], 0, 'Avec plaisir = gern, das ist eine Zusage. Die anderen drei sind Absagen.'),
-    H('On joue au foot samedi ?', 'Du hast keine Zeit. Welche Antwort passt?', ['Désolé, je ne peux pas.', 'Bonne idée !', 'D’accord !', 'Pourquoi pas ?'], 0, 'Désolé, je ne peux pas ist eine Absage. Die anderen sind Zusagen.'),
+    H('On joue au foot samedi ?', 'Du hast keine Zeit. Welche Antwort passt?', ['Désolé, je ne peux pas.', 'Bonne idée !', 'D’accord !', 'Pourquoi pas ? Oui !'], 0, 'Désolé, je ne peux pas ist eine Absage. Die anderen sind Zusagen.'),
     H('Comment allez-vous, madame ?', 'Welche Antwort passt? Achte auf tu und vous.', ['Très bien, merci. Et vous ?', 'Très bien, merci. Et toi ?', 'Salut ! Ça va ?', 'À demain, Léa !'], 0, 'Zu madame passt vous. Et toi ? wäre zu locker, Salut ! eine Begrüßung unter Freunden.'),
     H('Tu aimes le cinéma ?', 'Du liebst Kino. Welche Antwort passt?', ['Oui, j’adore le cinéma !', 'Non, j’adore le cinéma !', 'Oui, il adore le cinéma.', 'Non, tu adores le cinéma !'], 0, 'Du antwortest mit je und sagst Oui. Non, j’adore widerspricht sich selbst, il und tu sind die falschen Personen.'),
     H('Qu’est-ce que tu prends, Hugo ?', 'Du bist Hugo und möchtest eine heiße Schokolade. Welche Antwort passt?', ['Je prends un chocolat chaud.', 'Il prend un chocolat chaud.', 'Vous prenez un chocolat chaud.', 'Tu prends un chocolat chaud.'], 0, 'Du bist gemeint, deshalb antwortest du mit je prends.'),
     H('Tu fais du sport le mercredi ?', 'Du gehst schwimmen. Welche Antwort passt?', ['Oui, je fais de la natation.', 'Oui, je joue de la natation.', 'Oui, il fait de la natation.', 'Oui, je fais le natation.'], 0, 'faire de la natation (weiblich). jouer de passt nur zu Instrumenten, il ist die falsche Person, und le passt nicht zu natation.'),
     H('À quelle heure on se retrouve ?', 'Welche Antwort passt?', ['À deux heures.', 'Devant le cinéma.', 'Oui, d’accord.', 'Avec mon frère.'], 0, 'Gefragt ist eine Uhrzeit: à deux heures. Devant le cinéma beantwortet die Frage nach dem Ort.'),
-    H('On se retrouve où ?', 'Welche Antwort passt?', ['Devant le cinéma, à huit heures.', 'À huit heures.', 'Oui, avec plaisir.', 'Je joue au tennis.'], 0, 'Gefragt ist ein Ort: devant le cinéma. À huit heures allein nennt nur die Zeit.'),
+    H('On se retrouve où ?', 'Welche Antwort passt?', ['Devant le cinéma, à huit heures.', 'À huit heures.', 'Oui, avec grand plaisir, merci.', 'Je joue au tennis.'], 0, 'Gefragt ist ein Ort: devant le cinéma. À huit heures allein nennt nur die Zeit.'),
     H('Tu veux faire du sport demain ?', 'Du hast keine Lust. Welche Antwort passt?', ['Non, ça ne me dit rien.', 'Oui, bonne idée !', 'Oui, avec plaisir !', 'D’accord !'], 0, 'ça ne me dit rien = das reizt mich nicht. Die anderen drei sind Zusagen.'),
     /* selbst antworten: Lückensatz mit Ton */
     Object.assign(L('Samedi, je ___ au foot.', ['joue'], 'Du antwortest mit je und sagst: Samedi, je joue au foot. (jouer au + Spiel)', 'Hör die Frage und ergänze deine Antwort.'), { audio: 'Qu’est-ce que tu fais samedi ?' }),
@@ -3553,9 +3553,9 @@ Object.assign(THEMEN.find(t => t.id === 'hp4'), {
     /* Die beste Zusammenfassung wählen */
     H('Lucas a cours le lundi de huit heures à midi. Il a maths, français et histoire. À midi, il mange à la cantine avec ses amis.', 'Welche Zusammenfassung ist die beste?', ['Lucas erzählt, welche Fächer er montags am Vormittag hat und dass er mittags in der Kantine isst.', 'Lucas erzählt etwas über die Schule.', 'Lucas erzählt, dass er montags Sport und Englisch hat und zu Hause isst.'], 0, 'Die erste Kurzfassung nennt die Hauptsache und stimmt. Die zweite ist zu allgemein, bei der dritten kommen Sport, Englisch und das Essen zu Hause im Text nicht vor.'),
     H('Le cours d’anglais commence à dix heures et finit à onze heures. Ensuite, il y a la récréation. Elle dure vingt minutes.', 'Welche Zusammenfassung ist die beste?', ['Der Englischunterricht dauert eine Stunde, danach gibt es eine Pause von 20 Minuten.', 'Es geht um den Englischunterricht.', 'Der Englischunterricht dauert zwei Stunden, danach gibt es das Mittagessen.'], 0, 'Von zehn bis elf Uhr = eine Stunde, danach la récréation, vingt minutes. Die zweite Fassung ist zu allgemein, bei der dritten stimmt die Dauer nicht und das Mittagessen kommt nicht vor.'),
-    H('Dans mon école, il y a une grande cantine et une bibliothèque. J’aime la bibliothèque, parce que c’est sympa. Le mardi et le jeudi, je vais à la bibliothèque.', 'Welche Zusammenfassung ist die beste?', ['Die Person mag die Bibliothek ihrer Schule und geht dienstags und donnerstags hin.', 'Die Person erzählt von ihrer Schule.', 'Die Person mag die Kantine und geht jeden Tag hin.'], 0, 'Gesagt wird: Die Bibliothek ist sympa, und die Person geht mardi und jeudi hin. Die zweite Fassung ist zu allgemein, die dritte widerspricht dem Text.'),
+    H('Dans mon école, il y a une grande cantine et une bibliothèque. J’aime la bibliothèque, parce que c’est sympa. Le mardi et le jeudi, je vais à la bibliothèque.', 'Welche Zusammenfassung ist die beste?', ['Die Person mag die Bibliothek ihrer Schule und geht dienstags und donnerstags hin.', 'Die Person erzählt ausführlich von ihrer Schule, den Pausen und den Fächern.', 'Die Person mag die Kantine und geht jeden Tag hin.'], 0, 'Gesagt wird: Die Bibliothek ist sympa, und die Person geht mardi und jeudi hin. Die zweite Fassung ist zu allgemein, die dritte widerspricht dem Text.'),
     H('Léa a sport le jeudi à deux heures. Elle adore ça ! Au gymnase, elle joue au basket et au volley avec ses amies.', 'Welche Zusammenfassung ist die beste?', ['Léa hat donnerstags Sport im Turnsaal und liebt es.', 'Léa spricht über die Schule.', 'Léa hat donnerstags Sport, mag aber Basketball nicht.'], 0, 'Léa adore le sport (jeudi, gymnase). Die zweite Fassung ist zu allgemein (es geht genauer um den Sportunterricht), die dritte falsch: Sie spielt gern Basketball.'),
-    H('Demain, il n’y a pas de cours de maths. Le professeur est malade. Le cours de français commence à neuf heures.', 'Welche Zusammenfassung ist die beste?', ['Morgen fällt Mathe aus, weil der Lehrer krank ist, und Französisch beginnt um 9 Uhr.', 'Morgen gibt es Änderungen im Stundenplan.', 'Morgen fällt Mathe aus, und alle gehen früher heim.'], 0, 'Mathe fällt aus (il n’y a pas de cours), der Lehrer ist malade, Französisch beginnt um neuf heures. Die zweite Fassung ist zu allgemein, bei der dritten steht „früher heim“ nicht im Text.'),
+    H('Demain, il n’y a pas de cours de maths. Le professeur est malade. Le cours de français commence à neuf heures.', 'Welche Zusammenfassung ist die beste?', ['Morgen fällt Mathe aus, weil der Lehrer krank ist, und Französisch beginnt um 9 Uhr.', 'Morgen gibt es wegen eines kranken Lehrers ganz viele Änderungen im ganzen Stundenplan.', 'Morgen fällt Mathe aus, und alle gehen früher heim.'], 0, 'Mathe fällt aus (il n’y a pas de cours), der Lehrer ist malade, Französisch beginnt um neuf heures. Die zweite Fassung ist zu allgemein, bei der dritten steht „früher heim“ nicht im Text.'),
     /* Kernsätze in die Reihenfolge bringen */
     Object.assign(S('Hör zu und bring die vier Kernsätze in die Reihenfolge, in der du sie hörst.', ['Je fais du judo.', 'Je joue de la guitare.', 'Je vais au cinéma.', 'Je mange une pizza.'], 'Die Wörter d’abord, après, puis und enfin zeigen die Reihenfolge: zuerst Judo, danach Gitarre, dann Kino, zum Schluss Pizza. Welche Tätigkeit wann kommt, erfährst du nur durch das Hören.', false),
       { audio: 'Le samedi, d’abord, je fais du judo. Après, je joue de la guitare. Puis je vais au cinéma. Enfin, je mange une pizza.' }),
@@ -3663,7 +3663,7 @@ Object.assign(THEMEN.find(t => t.id === 'hp5'), {
     Object.assign(K('Du hörst einen Satz. Klicke alle Wörter an, die mit dem Wort davor verbunden werden.', 'Vous *avez* des *amis* français.', 'vous avez: das s wird zu z (vou-z-avez). des amis: ebenfalls z (de-z-amis).'), { audio: 'Vous avez des amis français.' }),
     H('les amis', 'Du hörst zwei Wörter. Welcher Laut verbindet sie?', ['ein z-Laut (summend)', 'ein t-Laut', 'kein Laut, die Wörter sind getrennt'], 0, 'les amis klingt wie „le-z-ami“: Das stumme s wird als z gesprochen.'),
     H('un grand ami', 'Du hörst drei Wörter. Welcher Laut steht zwischen grand und ami?', ['ein t-Laut', 'ein z-Laut', 'kein Laut'], 0, 'grand ami klingt wie „gran-t-ami“: Das stumme d wird als t hörbar.'),
-    H('les parents', 'Du hörst zwei Wörter. Wird gebunden?', ['nein, vor einem Konsonanten gibt es keinen z-Laut', 'ja, mit einem z-Laut', 'ja, mit einem t-Laut'], 0, 'parents beginnt mit einem Konsonanten, darum gibt es keine Bindung: les parents.'),
+    H('les parents', 'Du hörst zwei Wörter. Wird gebunden?', ['nein, vor einem Konsonanten gibt es keinen z-Laut', 'ja, mit einem z-Laut', 'ja, denn man hört deutlich einen t-Laut am Ende'], 0, 'parents beginnt mit einem Konsonanten, darum gibt es keine Bindung: les parents.'),
     H('Ils ont des amis.', 'Du hörst einen Satz. Was bedeutet er?', ['Sie haben Freunde.', 'Sie sind Freunde.', 'Sie haben Hunger.'], 0, 'Du hörst ein z vor ont (il-z-ont): ils ont = sie haben.'),
     H('Ils sont amis.', 'Du hörst einen Satz. Was bedeutet er?', ['Sie haben Freunde.', 'Sie sind Freunde.', 'Sie haben Hunger.'], 1, 'Vor sont hörst du ein scharfes s und kein z: ils sont = sie sind.'),
     H('Tu es français ?', 'Frage oder Aussage?', ['Frage (die Stimme steigt am Ende)', 'Aussage (die Stimme fällt am Ende)', 'Aufforderung (Befehl)'], 0, 'Bei einer Frage ohne Fragewort steigt die Stimme am Ende.'),
@@ -3768,8 +3768,8 @@ Object.assign(THEMEN.find(t => t.id === 'hp6'), {
     H('vent. vin.', 'Du hörst zwei Wörter hintereinander. Gleich oder verschieden?', ['gleich', 'verschieden: ü-Laut gegen u-Laut', 'verschieden: Nasal gegen Nasal'], 2, 'vent (Wind) hat den Nasal „an“, vin (Wein) den Nasal „in“.'),
     H('vent', 'Welches Wort hörst du?', ['vent (Wind)', 'vin (Wein)', 'ville (Stadt)'], 0, 'vent hat den Nasal „an“ und heißt Wind. vin hat „in“ und heißt Wein.'),
     H('J’aime le vin.', 'Was hörst du?', ['Ich mag den Wein.', 'Ich mag den Wind.', 'Ich mag die Stadt.'], 0, 'le vin = der Wein. Der Satz mit dem Wind wäre J’aime le vent.'),
-    H('Il est grand.', 'Wer ist groß?', ['ein Junge oder Mann', 'ein Mädchen oder eine Frau', 'mehrere Personen'], 0, 'Du hörst „il est grand“: Es geht um ein männliches Wesen.'),
-    H('Elle est grande.', 'Wer ist groß?', ['ein Junge oder Mann', 'ein Mädchen oder eine Frau', 'mehrere Personen'], 1, 'elle est grande = sie ist groß. Bei elle hörst du ein offenes e, bei grande ein d am Ende.'),
+    H('Il est grand.', 'Wer ist groß?', ['ein Junge oder Mann', 'ein Mädchen oder eine Frau', 'mehrere Personen auf einmal'], 0, 'Du hörst „il est grand“: Es geht um ein männliches Wesen.'),
+    H('Elle est grande.', 'Wer ist groß?', ['ein Junge oder Mann', 'ein Mädchen oder eine Frau', 'mehrere Personen auf einmal'], 1, 'elle est grande = sie ist groß. Bei elle hörst du ein offenes e, bei grande ein d am Ende.'),
     H('Elle est sympa.', 'Was hörst du?', ['Er ist nett.', 'Sie ist nett.', 'Sie sind nett.'], 1, 'elle = sie, il = er. sympa bleibt gleich.'),
     H('Je regarde les chats.', 'Um wie viele Katzen geht es?', ['eine', 'mehrere', 'keine'], 1, 'les chats = die Katzen (Mehrzahl). Das e in les ist geschlossen. In le chat (Einzahl) klingt es kurz und ähnlich wie ö.'),
     H('J’ai une amie à Paris.', 'Wer wohnt in Paris?', ['eine Freundin', 'ein Freund', 'zwei Freunde'], 0, 'une amie = eine Freundin. Bei un ami wäre ein Nasal zu hören.'),
@@ -3881,7 +3881,7 @@ Object.assign(THEMEN.find(t => t.id === 'hp7'), {
     H('On joue au basket à quatre heures.', 'Wann spielen sie Basketball?', ['um 4 Uhr', 'um 2 Uhr', 'um 6 Uhr'], 0, 'quatre heures = 4 Uhr.'),
     H('Ma tante joue du piano.', 'Was spielt die Tante?', ['Klavier', 'Gitarre', 'Fußball'], 0, 'jouer du piano = Klavier spielen.'),
     Z('a (hat) oder à (zu, in)? Setze ein.', ['a (hat)', 'à (zu, in)'], [['Léa … un chien.', 0], ['Je vais … l’école.', 1], ['Il … douze ans.', 0], ['Nous sommes … Vienne.', 1], ['Mon frère … un chat.', 0], ['Elle habite … Paris.', 1]], 'a (ohne Akzent) ist die Form von avoir: er/sie/es hat. à (mit Akzent) heißt zu, in oder nach.'),
-    A('Wie funktioniert Schattensprechen?', ['erst hören, dann leise mitsprechen, dann laut nachsprechen', 'erst alles aufschreiben, dann hören', 'nur lesen und nicht sprechen', 'nur mit Aufnahme und Mikrofon'], 0, 'Beim Schattensprechen hörst du zuerst, sprichst dann mit und dann nach. Die Seite nimmt nichts auf.'),
+    A('Wie funktioniert Schattensprechen?', ['erst hören, dann leise mitsprechen, dann laut nachsprechen', 'erst alles sorgfältig aufschreiben und danach einmal anhören', 'nur lesen und nicht sprechen', 'nur mit Aufnahme und Mikrofon'], 0, 'Beim Schattensprechen hörst du zuerst, sprichst dann mit und dann nach. Die Seite nimmt nichts auf.'),
     HV('Hör die Sprachnachricht von Hugo.', [
       ['', 'Salut Léa, c’est Hugo. Demain, nous avons maths à huit heures et sport à dix heures. Après, je joue au foot avec Max. Tu viens avec nous ? À demain !']], [
       ['Wann hat Hugo Mathematik?', ['um 8 Uhr', 'um 10 Uhr', 'um 6 Uhr'], 0],
@@ -4018,9 +4018,9 @@ Object.assign(THEMEN.find(t => t.id === 'hp8'), {
       ['Wann treffen sie sich?', ['am Sonntag um 2 Uhr', 'am Samstag um 2 Uhr', 'am Sonntag um 12 Uhr'], 0],
       ['Wo treffen sie sich?', ['vor dem Kino', 'im Kino', 'bei Inès zu Hause'], 0]
     ], 'Inès sagt für Samstag ab (Hausübung, Zimmer aufräumen). Dafür treffen sich die beiden am Sonntag um zwei Uhr vor dem Kino.'),
-    H('Samedi, c’est l’anniversaire de ma sœur. Elle a quinze ans. Nous faisons une fête chez nous. Nous invitons dix copines. Ma mère fait un gâteau et moi, je choisis la musique. Les invités arrivent à sept heures.', 'Welche Zusammenfassung passt am besten?', ['Die Person bereitet mit der Familie die Geburtstagsfeier der Schwester vor.', 'Die Person sagt die Geburtstagsfeier der Schwester ab.', 'Die Person kauft ein Geschenk für den Vater.'], 0, 'Es geht um die Feier zum 15. Geburtstag der Schwester: Mutter macht den Kuchen, die erzählende Person wählt die Musik.'),
+    H('Samedi, c’est l’anniversaire de ma sœur. Elle a quinze ans. Nous faisons une fête chez nous. Nous invitons dix copines. Ma mère fait un gâteau et moi, je choisis la musique. Les invités arrivent à sept heures.', 'Welche Zusammenfassung passt am besten?', ['Die Person bereitet mit der Familie die Geburtstagsfeier der Schwester vor.', 'Die Person sagt die Geburtstagsfeier der Schwester wegen Krankheit ab.', 'Die Person kauft ein Geschenk für den Vater.'], 0, 'Es geht um die Feier zum 15. Geburtstag der Schwester: Mutter macht den Kuchen, die erzählende Person wählt die Musik.'),
     H('Léo habite près du centre-ville. Chaque matin, il prend le bus pour aller au lycée. Le bus passe devant la gare et la mairie. Après les cours, il rentre à pied avec ses copains. Ça prend vingt minutes.', 'Welche Zusammenfassung passt am besten?', ['Léo fährt mit dem Bus in die Schule und geht nach dem Unterricht zu Fuß heim.', 'Léo geht zu Fuß in die Schule und fährt mit dem Bus heim.', 'Léo wohnt weit weg und fährt immer mit dem Auto.'], 0, 'Morgens Bus, nach dem Unterricht zu Fuß mit den Freunden (20 Minuten).'),
-    H('Au marché, je prends du pain, du fromage et deux kilos de pommes. Le pain, c’est deux euros. Les pommes, c’est quatre euros. J’ai vingt euros. Alors, j’achète aussi un gâteau pour ma mère.', 'Welche Zusammenfassung passt am besten?', ['Eine Person kauft auf dem Markt Brot, Käse und Äpfel und nimmt noch einen Kuchen für die Mutter mit.', 'Eine Person hat zu wenig Geld und kauft nichts.', 'Eine Person kauft in der Bäckerei Brot für die Schule.'], 0, 'Sie hat genug Geld (20 Euro) und kauft zusätzlich einen Kuchen für ihre Mutter.'),
+    H('Au marché, je prends du pain, du fromage et deux kilos de pommes. Le pain, c’est deux euros. Les pommes, c’est quatre euros. J’ai vingt euros. Alors, j’achète aussi un gâteau pour ma mère.', 'Welche Zusammenfassung passt am besten?', ['Eine Person kauft auf dem Markt Brot, Käse und Äpfel und nimmt noch einen Kuchen für die Mutter mit.', 'Eine Person hat zu wenig Geld und kauft nichts.', 'Eine Person kauft in der Bäckerei nur ein Brot für die Jause in der Schule und geht dann heim.'], 0, 'Sie hat genug Geld (20 Euro) und kauft zusätzlich einen Kuchen für ihre Mutter.'),
     Object.assign(S('Du hörst einen Text. Bringe die Ereignisse in die richtige Reihenfolge.', ['Zoé fait ses devoirs.', 'Elle joue au basket.', 'Elle mange une pizza.', 'Elle regarde un film.'], 'D’abord (zuerst) macht Zoé die Hausübung, ensuite (dann) spielt sie Basketball, après (danach) isst sie eine Pizza, enfin (schließlich) schaut sie einen Film. Die Reihenfolge steht nirgends sonst: Du erfährst sie nur durch das Hören und durch die Signalwörter.', false), { audio: 'D’abord, Zoé fait ses devoirs. Ensuite, elle joue au basket. Après, elle mange une pizza. Enfin, elle regarde un film.' }),
     Object.assign(S('Du hörst einen Text. Bringe die Ereignisse in die richtige Reihenfolge.', ['Léa achète du pain.', 'Elle prend du fromage.', 'Elle achète des pommes.', 'Elle prend un gâteau.'], 'D’abord kauft Léa Brot, ensuite nimmt sie Käse, après kauft sie Äpfel, enfin nimmt sie einen Kuchen. Die Reihenfolge erfährst du nur durch das Hören.', false), { audio: 'D’abord, Léa achète du pain. Ensuite, elle prend du fromage. Après, elle achète des pommes. Enfin, elle prend un gâteau.' }),
     Object.assign(L('— ___', ['Oui, avec plaisir', 'Avec plaisir', 'Oui, d’accord', 'D’accord', 'Oui, bonne idée', 'Bonne idée', 'Pourquoi pas', 'Oui, bien sûr', 'Oui, super', 'Avec plaisir, merci', 'Oui, je viens', 'Oui, je veux venir', 'Oui', 'Oui, merci'], 'Du sagst zu. Passend sind zum Beispiel: Oui, avec plaisir ! / D’accord ! / Bonne idée ! / Pourquoi pas ? / Oui, je viens.', 'Du hörst eine Einladung. Antworte mit einer Zusage (zum Beispiel „Ja, gern!“ oder „Einverstanden!“).'), { audio: 'Salut ! Tu viens à ma fête samedi ?' }),
@@ -4028,7 +4028,7 @@ Object.assign(THEMEN.find(t => t.id === 'hp8'), {
     Object.assign(L('L’anniversaire de Lola, c’est le ___ mars.', ['quinze', '15'], 'quinze = 15. L’anniversaire de Lola, c’est le quinze mars.', 'Du hörst ein kurzes Gespräch. Ergänze das Datum mit Buchstaben.'), { audio: 'C’est quand, ton anniversaire, Lola ? C’est le quinze mars.' }),
     H('Tu veux venir à ma fête samedi ?', 'Du hörst eine Einladung. Welche Antwort passt?', ['Oui, avec plaisir !', 'Il est huit heures.', 'C’est cinq euros.', 'J’habite à Vienne.'], 0, 'Auf eine Einladung antwortest du mit einer Zusage oder einer Absage: Oui, avec plaisir !'),
     H('Excusez-moi, où est la gare, s’il vous plaît ?', 'Du hörst eine Frage. Welche Antwort passt?', ['Allez tout droit, puis tournez à gauche.', 'Je voudrais un kilo de pommes.', 'J’ai quinze ans.', 'Joyeux anniversaire !'], 0, 'Die Frage nach dem Weg beantwortest du mit einer Wegbeschreibung.'),
-    H('Vous désirez ?', 'Du hörst eine Frage im Geschäft. Welche Antwort passt?', ['Je voudrais un kilo de tomates, s’il vous plaît.', 'Je suis autrichien.', 'C’est le douze mars.', 'Il est midi.'], 0, 'Vous désirez ? = Was darf es sein? Du bestellst etwas: Je voudrais …'),
+    H('Vous désirez ?', 'Du hörst eine Frage im Geschäft. Welche Antwort passt?', ['Je voudrais un kilo de tomates, s’il vous plaît.', 'Je suis autrichien et j’habite à Vienne, merci.', 'C’est le douze mars.', 'Il est midi.'], 0, 'Vous désirez ? = Was darf es sein? Du bestellst etwas: Je voudrais …'),
     H('À quelle heure tu te lèves ?', 'Du hörst eine Frage. Welche Antwort passt?', ['Je me lève à sept heures.', 'Je vais bien, merci.', 'Ça fait dix euros.', 'Il habite à Lyon.'], 0, 'À quelle heure = um wie viel Uhr. Die Antwort nennt eine Uhrzeit: Je me lève à sept heures.'),
     D('Je me lève à sept heures et je vais au lycée à pied.', ['Je me lève à sept heures et je vais au lycée à pied.'], 'Ich stehe um sieben Uhr auf und gehe zu Fuß in die Schule.', 'Hör zu und schreibe den längeren Satz. Tipp: Höre ihn in Stücken (🐢🐢 Langsam).'),
     D('Samedi, je fais une fête pour mon anniversaire.', ['Samedi, je fais une fête pour mon anniversaire.'], 'Am Samstag mache ich ein Fest zu meinem Geburtstag.', 'Hör zu und schreibe den längeren Satz. Tipp: Höre ihn in Stücken (🐢🐢 Langsam).'),
@@ -4256,7 +4256,7 @@ Object.assign(THEMEN.find(t => t.id === 'kul2'), {
     S('Ordne die Wörter zu einem Satz.', ['Nice', 'est', 'au', 'bord', 'de', 'la', 'mer'], 'Nice est au bord de la mer.', true),
     H('Marseille est une grande ville au bord de la mer Méditerranée.', 'Wo liegt Marseille?', ['am Mittelmeer', 'am Atlantik', 'in den Alpen', 'an der Seine'], 0, 'au bord de la mer Méditerranée.'),
     H('La Bretagne est dans l’ouest de la France.', 'Wo liegt die Bretagne?', ['im Westen', 'im Osten', 'im Süden', 'im Norden'], 0, 'dans l’ouest = im Westen.'),
-    H('Le quatorze juillet, c’est la fête nationale.', 'Was ist am 14. Juli?', ['der Nationalfeiertag', 'Weihnachten', 'ein Geburtstag', 'Schulbeginn'], 0, 'la fête nationale.'),
+    H('Le quatorze juillet, c’est la fête nationale.', 'Was ist am 14. Juli?', ['der Nationalfeiertag', 'Weihnachten', 'ein Geburtstag', 'der Schulbeginn'], 0, 'la fête nationale.'),
     D('Paris est la capitale de la France.', ['Paris est la capitale de la France.'], 'Paris ist die Hauptstadt Frankreichs.'),
     D('Je voudrais visiter la Bretagne.', ['Je voudrais visiter la Bretagne.'], 'Ich möchte die Bretagne besuchen.'),
     D('Le drapeau est bleu, blanc et rouge.', ['Le drapeau est bleu, blanc et rouge.'], 'Die Flagge ist blau, weiß und rot.'),
@@ -4312,7 +4312,7 @@ const mehr = (id, aufgaben, karten) => { const t = THEMEN.find(x => x.id === id)
 /* 21.12.2026 */
 mehr('fr0', [
   A('Wie klingt „au“ in „jaune“?', ['wie o', 'wie au in „Haus“', 'wie a', 'wie ü'], 0, '„au“ und „eau“ klingen im Französischen wie o.'),
-  A('Wie klingt das „g“ in „rouge“?', ['weich, wie das g in „Garage“ (zweites g)', 'hart, wie in „Gans“', 'wie k', 'gar nicht'], 0, 'g vor e und i ist weich; vor a, o und u ist es hart.'),
+  A('Wie klingt das „g“ in „rouge“?', ['weich, wie das g in „Garage“ (zweites g)', 'hart, wie das g in „Gans“ oder „gut“', 'wie k', 'gar nicht'], 0, 'g vor e und i ist weich; vor a, o und u ist es hart.'),
   L('le + ami → ___', ['l’ami', 'l\'ami'], 'Vor Vokal wird le zu l’.', 'Verbinde die Wörter richtig.'),
   K('Klicke alle Wörter an, in denen man den Laut „u“ (geschrieben ou) hört.', '*rouge* lune *bonjour* rue *vous*', '„ou“ klingt wie deutsches u, „u“ in „lune“ und „rue“ wie ü.'),
   H('la voiture', 'Du hörst ein Wort. Was bedeutet es?', ['das Auto', 'die Straße', 'die Schwester', 'der Käse'], 0, 'la voiture = das Auto; „oi“ klingt wie „ua“.')
@@ -4380,7 +4380,7 @@ mehr('kul2', [
   A('Wie heißt der höchste Berg der Alpen an der Grenze zwischen Frankreich und Italien?', ['le mont Blanc', 'le mont Ventoux', 'le puy de Dôme', 'le mont Saint-Michel'], 0, 'Der Mont Blanc ist rund 4800 m hoch.'),
   Z('Fluss oder Stadt?', ['un fleuve', 'une ville'], [['la Loire', 0], ['Lyon', 1], ['la Garonne', 0], ['Toulouse', 1]], 'fleuve = Fluss, der ins Meer mündet.'),
   L('La Seine traverse ___. (Hauptstadt)', 'Paris', 'Die Seine fließt durch Paris.'),
-  A('Was ist ein „TGV“?', ['ein Hochgeschwindigkeitszug', 'ein Käse', 'ein Fest', 'eine Schule'], 0, 'TGV = train à grande vitesse.')
+  A('Was ist ein „TGV“?', ['ein Hochgeschwindigkeitszug', 'ein Käse', 'ein Fest', 'eine Schule auf dem Land'], 0, 'TGV = train à grande vitesse.')
 ], [['la côte', 'die Küste'], ['le fleuve', 'der Strom, Fluss'], ['l’île', 'die Insel'], ['le port', 'der Hafen']]);
 mehr('hp3', [
   H('Il est huit heures et quart.', 'Wie spät ist es?', ['8:15', '8:45', '7:45', '4:08'], 0, 'et quart = Viertel nach.'),
@@ -4395,9 +4395,9 @@ mehr('hp4', [
   D('Il fait beau.', 'Il fait beau.', 'Es ist schönes Wetter.')
 ], [['parce que', 'weil'], ['le spectacle', 'die Aufführung'], ['l’horaire', 'der Fahrplan'], ['acheter', 'kaufen']]);
 mehr('hp8', [
-  H('Excusez-moi, à quelle heure part le prochain train pour Lyon ?', 'Was will die Person wissen?', ['die Abfahrtszeit des nächsten Zugs nach Lyon', 'den Preis einer Karte nach Lyon', 'den Weg zum Bahnhof', 'ob der Zug aus Lyon kommt'], 0, 'à quelle heure part … = wann fährt … ab.'),
+  H('Excusez-moi, à quelle heure part le prochain train pour Lyon ?', 'Was will die Person wissen?', ['die Abfahrtszeit des nächsten Zugs nach Lyon', 'den Preis einer Fahrkarte nach Lyon', 'den Weg zum Bahnhof', 'ob der Zug aus Lyon kommt'], 0, 'à quelle heure part … = wann fährt … ab.'),
   H('Ce soir, on reste à la maison. On prépare une pizza ensemble.', 'Was ist geplant?', ['daheim gemeinsam Pizza machen', 'im Restaurant essen', 'ins Kino gehen', 'eine Pizza bestellen und abholen'], 0, 'rester à la maison = zu Hause bleiben, préparer = zubereiten.'),
-  A('Jemand fragt: « Qu’est-ce que tu fais ce week-end ? » Welche Antwort passt?', ['Je vais voir mes grands-parents.', 'Il est cinq heures.', 'Je m’appelle Nina.', 'C’est trois euros.'], 0, 'Gefragt ist nach den Plänen.'),
+  A('Jemand fragt: « Qu’est-ce que tu fais ce week-end ? » Welche Antwort passt?', ['Je vais voir mes grands-parents.', 'Il est cinq heures.', 'Je m’appelle Nina et toi ?', 'C’est trois euros.'], 0, 'Gefragt ist nach den Plänen.'),
   D('À bientôt !', ['À bientôt !', 'À bientôt'], 'À bientôt = Bis bald.')
 ], [['rester', 'bleiben'], ['ensemble', 'gemeinsam'], ['prochain', 'nächster'], ['partir', 'wegfahren, abfahren']]);
 

@@ -61,7 +61,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr13'), {
     A('Wie sagst du „Er fragt, ob du kommst“?', ['Il demande si tu viens.', 'Il demande que tu viens.', 'Il demande est-ce que tu viens.', 'Il dit si tu viens.'], 0, 'demander si = fragen, ob.'),
     A('Wie lautet der Imperativ von „être“ (tu)? „___ patient !“', ['Sois', 'Es', 'Être', 'Soit'], 0, 'être: sois, soyons, soyez.'),
     A('Was bedeutet „Quel temps fait-il ?“', ['Wie ist das Wetter?', 'Wie spät ist es?', 'Wie alt bist du?', 'Wo wohnst du?'], 0, 'temps = Wetter oder Zeit.'),
-    A('Wie klingt das „s“ in „maison“?', ['summend, wie englisch z in zoo', 'wie scharfes s', 'wie sch', 'es ist stumm'], 0, 'Zwischen zwei Vokalen: weiches s.'),
+    A('Wie klingt das „s“ in „maison“?', ['summend, wie englisch z in zoo', 'wie ein scharfes s in „Fuß“', 'wie sch', 'es ist stumm'], 0, 'Zwischen zwei Vokalen: weiches s.'),
     A('Wie sagst du „Wir haben uns gut amüsiert“ (gemischt)?', ['Nous nous sommes bien amusés.', 'Nous avons nous amusé bien.', 'Nous nous avons amusés.', 'Nous sommes amusé.'], 0, 'être + Angleichung: amusés.'),
     L('Il ___ beau aujourd’hui.', ['fait'], 'il fait beau.', 'Welches Verb fehlt?'),
     L('Il ___ en hiver. (Schnee)', ['neige'], 'il neige.', 'Welches Verb fehlt?'),

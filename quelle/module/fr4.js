@@ -89,7 +89,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr4'), {
     A('Wie sagst du „im Frühling“?', ['au printemps', 'en printemps', 'dans le printemps', 'à printemps'], 0, 'Nur beim Frühling: au printemps.'),
     A('Was passt als freundliche Antwort auf „On va au cinéma ce soir ?“', ['Bonne idée !', 'Au revoir !', 'Je m’appelle Léa.', 'J’ai quinze ans.'], 0, 'Bonne idée ! = Gute Idee!'),
     A('Was bedeutet „ce week-end“?', ['an diesem Wochenende', 'jedes Wochenende', 'letztes Wochenende', 'nächstes Jahr'], 0, 'ce = dieses, le week-end = das Wochenende.'),
-    A('Welche Antwort ist eine Absage?', ['Désolé, je ne peux pas.', 'Avec plaisir !', 'Pourquoi pas ?', 'D’accord !'], 0, 'je ne peux pas = ich kann nicht.'),
+    A('Welche Antwort ist eine Absage?', ['Désolé, je ne peux pas.', 'Avec plaisir !', 'Pourquoi pas ? D’accord !', 'D’accord !'], 0, 'je ne peux pas = ich kann nicht.'),
     A('Wie sagst du „Ich spiele gern Gitarre“?', ['J’aime jouer de la guitare.', 'J’aime joue la guitare.', 'J’aime jouer la guitare.', 'Je suis aime jouer de la guitare.'], 0, 'aimer + Infinitiv; Instrument mit jouer de la.'),
     L('Nous ___ (faire) du sport.', ['faisons'], 'nous faisons.', 'Setze die richtige Form ein.'),
     L('Vous ___ (faire) du ski ?', ['faites'], 'vous faites.', 'Setze die richtige Form ein.'),

@@ -109,7 +109,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr9'), {
     S('Ordne die Wörter zu einem Satz.', ['J’habite', 'dans', 'un', 'bel', 'appartement'], 'J’habite dans un bel appartement.', true),
     H('Dans ma chambre, il y a un lit, un bureau et une grande armoire.', 'Was hat das Zimmer nicht?', ['ein Sofa', 'ein Bett', 'einen Schreibtisch', 'einen Kasten'], 0, 'Es werden Bett, Schreibtisch und Kasten genannt, kein Sofa.'),
     H('Mon appartement est au troisième étage et il a un petit balcon.', 'Wo wohnt die Person?', ['im dritten Stock', 'im Erdgeschoß', 'im ersten Stock', 'im Keller'], 0, 'troisième étage = dritter Stock.'),
-    H('La table est entre la fenêtre et la porte.', 'Wo steht der Tisch?', ['zwischen Fenster und Tür', 'vor dem Fenster', 'hinter der Tür', 'neben dem Bett'], 0, 'entre … et … = zwischen.'),
+    H('La table est entre la fenêtre et la porte.', 'Wo steht der Tisch?', ['zwischen Fenster und Tür', 'vor dem Fenster', 'hinter der Tür', 'neben dem großen Bett'], 0, 'entre … et … = zwischen.'),
     H('Ma sœur est plus petite que moi mais elle est aussi sportive que mon frère.', 'Wer ist kleiner?', ['die Schwester', 'der Bruder', 'die Person selbst', 'niemand'], 0, 'plus petite que moi = kleiner als ich.'),
     D('Ma chambre est bleue et blanche.', ['Ma chambre est bleue et blanche.'], 'Mein Zimmer ist blau und weiß.'),
     D('Le livre est sur la table.', ['Le livre est sur la table.'], 'Das Buch liegt auf dem Tisch.'),

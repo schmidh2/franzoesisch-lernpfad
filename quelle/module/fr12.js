@@ -80,7 +80,7 @@ Object.assign(THEMEN.find(t => t.id === 'fr12'), {
     A('Wie sagst du „Meiner Meinung nach ist das cool“?', ['À mon avis, c’est cool.', 'Dans mon avis, c’est cool.', 'En mon avis, c’est cool.', 'De mon avis, c’est cool.'], 0, 'à mon avis.'),
     A('Welches Pronomen ersetzt „le gâteau“ in „Je mange le gâteau“?', ['le', 'la', 'les', 'lui'], 0, 'direktes Objekt, männlich: le.'),
     A('Ich rufe Marie an: „Je ___ téléphone.“', ['lui', 'la', 'le', 'leur'], 0, 'téléphoner à qn: indirektes Objekt, Einzahl: lui.'),
-    A('Wo steht das Objektpronomen?', ['vor dem konjugierten Verb', 'nach dem Verb', 'am Satzende', 'vor dem Subjekt'], 0, 'Je le mange.'),
+    A('Wo steht das Objektpronomen?', ['vor dem konjugierten Verb', 'nach dem konjugierten Verb', 'am Satzende', 'vor dem Subjekt'], 0, 'Je le mange.'),
     A('Wie sagst du „Ich werde es essen“ (le gâteau)?', ['Je vais le manger.', 'Je le vais manger.', 'Je vais manger le.', 'Je vais mange le.'], 0, 'Das Pronomen steht vor dem Infinitiv.'),
     A('Welches Relativpronomen passt? „La fille ___ parle est ma cousine.“', ['qui', 'que', 'où', 'quoi'], 0, 'qui ersetzt das Subjekt.'),
     A('Welches Relativpronomen passt? „Le film ___ je regarde est drôle.“', ['que', 'qui', 'où', 'quand'], 0, 'que ersetzt das Objekt.'),

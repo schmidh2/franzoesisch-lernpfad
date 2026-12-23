@@ -76,7 +76,7 @@ Object.assign(THEMEN.find(t => t.id === 'kul2'), {
     S('Ordne die Wörter zu einem Satz.', ['Nice', 'est', 'au', 'bord', 'de', 'la', 'mer'], 'Nice est au bord de la mer.', true),
     H('Marseille est une grande ville au bord de la mer Méditerranée.', 'Wo liegt Marseille?', ['am Mittelmeer', 'am Atlantik', 'in den Alpen', 'an der Seine'], 0, 'au bord de la mer Méditerranée.'),
     H('La Bretagne est dans l’ouest de la France.', 'Wo liegt die Bretagne?', ['im Westen', 'im Osten', 'im Süden', 'im Norden'], 0, 'dans l’ouest = im Westen.'),
-    H('Le quatorze juillet, c’est la fête nationale.', 'Was ist am 14. Juli?', ['der Nationalfeiertag', 'Weihnachten', 'ein Geburtstag', 'Schulbeginn'], 0, 'la fête nationale.'),
+    H('Le quatorze juillet, c’est la fête nationale.', 'Was ist am 14. Juli?', ['der Nationalfeiertag', 'Weihnachten', 'ein Geburtstag', 'der Schulbeginn'], 0, 'la fête nationale.'),
     D('Paris est la capitale de la France.', ['Paris est la capitale de la France.'], 'Paris ist die Hauptstadt Frankreichs.'),
     D('Je voudrais visiter la Bretagne.', ['Je voudrais visiter la Bretagne.'], 'Ich möchte die Bretagne besuchen.'),
     D('Le drapeau est bleu, blanc et rouge.', ['Le drapeau est bleu, blanc et rouge.'], 'Die Flagge ist blau, weiß und rot.'),
